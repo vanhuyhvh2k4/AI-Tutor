@@ -61,8 +61,7 @@ export default function ListeningReviewScreen() {
           <Text className="text-[16px] font-bold text-ink">Grammar Note</Text>
         </View>
         <Text className="mt-3 text-[14px] leading-7 text-muted">
-          The word <Text className="font-bold text-[#18A24D]">magnifique</Text> is an adjective that
-          doesn&apos;t change gender in its singular form.
+          Tip: <Text className="font-bold text-[#18A24D]">beautiful</Text> is a common adjective.
         </Text>
       </View>
 
@@ -77,7 +76,7 @@ export default function ListeningReviewScreen() {
         onPress={() => router.push("/practice/speaking-intro")}
         className="mt-6 w-full flex-row items-center justify-center gap-2 rounded-[18px] bg-[#10A63D] py-5"
       >
-        <Text className="text-[16px] font-bold text-white">Continue Journey</Text>
+        <Text className="text-[16px] font-bold text-white">Keep Practicing</Text>
         <MaterialCommunityIcons name="arrow-right" size={18} color="#FFFFFF" />
       </Pressable>
     </FlowScreen>

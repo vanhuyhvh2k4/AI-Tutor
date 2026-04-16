@@ -14,7 +14,7 @@ export const homeStats = {
   wordsLearned: 450,
   peakTag: "TODAY'S PEAK",
   peakTitle: "Mastering Idioms in Business",
-  peakDescription: "15 minutes of immersive contextual practice.",
+  peakDescription: "15 minutes of useful speaking practice.",
 };
 
 export const modulesDashboard = {
@@ -24,7 +24,7 @@ export const modulesDashboard = {
   dailyGoalCopy: "Almost there.",
   peakEyebrow: "TODAY'S PEAK",
   peakTitle: "Mastering Idioms in Business",
-  peakDescription: "15 minutes of immersive contextual practice.",
+  peakDescription: "15 minutes of useful speaking practice.",
   streakValue: "12",
   streakLabel: "Day Streak",
   wordValue: "450",
@@ -70,10 +70,10 @@ export const progressSnapshot = {
 };
 
 export const dailyFlowVariant = {
-  greeting: "Welcome back, Scholar",
+  greeting: "Welcome back",
   headline: "Daily Flow",
-  resumeTag: "ADVANCED B2",
-  resumeTitle: "Mastering\nPhrasal Verbs",
+  resumeTag: "A2",
+  resumeTitle: "Phrasal Verbs\nBasics",
   streakValue: "12",
   pointsValue: "840",
   upcoming: [
@@ -106,7 +106,7 @@ export const aiRecommendation = {
 
 export const recentWords = {
   title: "Recent Words",
-  subtitle: "Your lexicon is expanding. You've mastered 5 new terms today.",
+  subtitle: "You learned 5 new words today.",
   badgeTitle: "GROWTH STREAK",
   badgeCopy: "Your vocabulary is in the top 5%\nthis week.",
   badgeMeta: "+12 Words",
@@ -238,36 +238,36 @@ export const topicDetail = {
   remaining: 7,
   words: [
     {
-      id: "bosque",
-      word: "Bosque",
-      translation: "Forest",
+      id: "forest",
+      word: "Forest",
+      translation: "A large area full of trees",
       icon: "leaf" as IconName,
       mastered: true,
     },
     {
-      id: "montana",
-      word: "Montana",
-      translation: "Mountain",
+      id: "mountain",
+      word: "Mountain",
+      translation: "A very high hill",
       icon: "image-filter-hdr" as IconName,
       mastered: true,
     },
     {
-      id: "lluvia",
-      word: "Lluvia",
-      translation: "Rain",
+      id: "rain",
+      word: "Rain",
+      translation: "Water that falls from the sky",
       icon: "water" as IconName,
     },
     {
-      id: "relampago",
-      word: "Relampago",
-      translation: "Lightning",
+      id: "lightning",
+      word: "Lightning",
+      translation: "A bright flash in the sky during a storm",
       icon: "lock-outline" as IconName,
       locked: true,
     },
     {
-      id: "arrecife",
-      word: "Arrecife",
-      translation: "Reef",
+      id: "reef",
+      word: "Reef",
+      translation: "A line of rocks or coral in the sea",
       icon: "lock-outline" as IconName,
       locked: true,
     },
@@ -354,7 +354,7 @@ export const aiSession = {
       route: "/ai/history" as Href,
     },
   ],
-  promptTip: 'Try: "Give me one easier and one more advanced reply."',
+  promptTip: 'Try: "Give me one easy reply."',
 };
 
 export const aiExamples = [
@@ -363,25 +363,24 @@ export const aiExamples = [
     focus: "VOCABULARY FOCUS",
     word: "Luminous",
     phonetic: "/ˈlo͞omənəs/",
-    etymology: "Latin: lumen (light)",
-    difficulty: "B2",
+    etymology: "From Latin lumen (light)",
+    difficulty: "A2",
     example: "The luminous dial of the old watch glowed softly in the velvet darkness of the library.",
-    translation:
-      "La esfera luminosa del viejo reloj brillaba suavemente en la oscuridad aterciopelada de la biblioteca.",
+    translation: "The watch face glowed softly in the dark library.",
     nuance:
-      "While bright refers to raw intensity, luminous often implies a soft, steady glow or a quality of reflecting light from within.",
+      "Bright is a common word for strong light. Luminous often suggests a softer light that seems to glow.",
   },
   {
     id: "resilience",
     focus: "WORD OF THE DAY",
     word: "Resilience",
     phonetic: "/rɪˈzɪl.i.əns/",
-    etymology: "Latin resilire, meaning to leap back.",
-    difficulty: "B2",
+    etymology: "From Latin resilire (to bounce back)",
+    difficulty: "A2",
     example: "His resilience in the face of adversity was truly inspiring to the entire team.",
-    translation: "Su resiliencia frente a la adversidad fue realmente inspiradora para todo el equipo.",
+    translation: "He stayed strong in a hard time.",
     nuance:
-      "Resilience highlights recovery after strain, while endurance focuses more on lasting through difficulty over time.",
+      "Resilience means you bounce back after a hard time.",
   },
 ];
 
@@ -426,7 +425,7 @@ export const aiFeedback = {
     "Natural sentence pacing through the middle.",
   ],
   nextSteps: [
-    "Hold the final consonant a little longer in 'botanique'.",
+    "Hold the last sound a bit longer.",
     "Pause slightly less between the article and noun.",
     "Repeat once at a slower speed, then once naturally.",
   ],
@@ -461,15 +460,15 @@ export const aiFeedbackSnapshot = {
 export const translationContext = {
   eyebrow: "LINGUISTIC INSIGHT",
   title: "Translation",
-  sourceTag: "JAPANESE",
-  sourceText: "木漏れ日",
-  sourceNote: "Komorebi",
+  sourceTag: "ENGLISH",
+  sourceText: "Study buddy",
+  sourceNote: "A friendly partner you learn with",
   targetTag: "ENGLISH",
-  targetText: "Sunlight filtering through the\nleaves of trees.",
-  contextTitle: "Cultural Context",
+  targetText: "Study buddy",
+  contextTitle: "Usage Tip",
   contextBody:
-    "This untranslatable word captures the Japanese aesthetic of wabi-sabi-finding beauty in the transient nature of light and shadow. It emphasizes a moment of quiet connection with nature.",
-  chips: ["KO-MO-RE-BI", "Nature"],
+    'Use it when you talk about someone who helps you practice, for example: "My classmate is my study buddy."',
+  chips: ["STUDY", "Friends"],
 };
 
 export const roleplaySetup = {
@@ -504,15 +503,14 @@ export const roleplaySetup = {
 export const roleplayChat = {
   title: "Roleplay Session",
   timer: "08:42",
-  scenario: "Ordering at a Parisian\nCafe",
-  accent: "Vwa-la",
-  assistantLabel: "LE SERVEUR",
-  assistantText:
-    "Bonjour ! Bienvenue au Petit Jardin.\nVous désirez commander tout de\nsuite ?",
-  assistantNote: "Petit Jardin (Little Garden)",
+  scenario: "Ordering at a\nCoffee Shop",
+  accent: "Hello!",
+  assistantLabel: "CASHIER",
+  assistantText: "Hello! Welcome to Bean House.\nAre you ready to order?",
+  assistantNote: "Tip: Keep it short and clear.",
   userLabel: "YOU",
-  userText: "Oui, je voudrais un cafe au lait et un\ncroissant, s'il vous plait.",
-  quickReplies: ['"C\'est tout, merci."', '"Quel est le prix ?"', "Hint"],
+  userText: "Yes. A coffee, please.",
+  quickReplies: ['"That is all, thank you."', '"How much is it?"', "Hint"],
 };
 
 export const aiSuggestions = {
@@ -547,13 +545,13 @@ export const aiSaveResponse = {
 
 export const aiHistory = {
   title: "History",
-  subtitle: "Review your path to mastery.",
+  subtitle: "Review your progress.",
   items: [
     {
       id: "lit",
-      title: "French Literature",
+      title: "Easy Reading",
       meta: "TODAY",
-      subtitle: "Discussing Baudelaire's Les Fleurs du Mal.",
+      subtitle: "Reading a short story with simple new words.",
       icon: "book-open-variant" as IconName,
       active: true,
     },
@@ -582,7 +580,7 @@ export const aiHistory = {
 };
 
 export const nuanceAnalysis = {
-  title: "Word Nuance",
+  title: "Word Meaning",
   pair: ["Big", "Enormous"] as const,
   cards: [
     {
@@ -643,7 +641,7 @@ export const quizResult = {
   time: "4:12",
   xp: "150",
   accuracy: "90%",
-  title: "Verdant Scholar",
+  title: "Strong Progress",
 };
 
 export const timedQuizQuestion = {
@@ -747,16 +745,16 @@ export const mistakeNotebook = {
     {
       id: "grammar",
       tag: "Grammar",
-      question: 'The phrase for "I am reading" in French\nis...',
-      wrong: "Je suis lis",
-      correct: "Je lis",
+      question: 'Choose the correct sentence for "I am reading."',
+      wrong: "I am read",
+      correct: "I am reading",
     },
     {
       id: "vocab",
       tag: "Vocabulary",
-      question: 'Translate "The Apple" to Spanish:',
-      wrong: "El manzana",
-      correct: "La manzana",
+      question: 'Choose the correct sentence for "She eats an apple."',
+      wrong: "She eat apple",
+      correct: "She eats an apple",
     },
     {
       id: "particles",
@@ -883,18 +881,18 @@ export const listeningQuestion = {
   options: [
     {
       id: "A",
-      phrase: "Le vent souffle fort",
+      phrase: "The wind is strong",
       translation: "The wind is blowing hard",
     },
     {
       id: "B",
-      phrase: "Le soleil se lève",
+      phrase: "The sun is rising",
       translation: "The sun is rising",
       correct: true,
     },
     {
       id: "C",
-      phrase: "La pluie tombe doucement",
+      phrase: "The rain is falling",
       translation: "The rain falls softly",
     },
   ],
@@ -902,12 +900,11 @@ export const listeningQuestion = {
 
 export const listeningReview = {
   title: "Excellent!",
-  subtitle: "Your ear is becoming attuned.",
-  transcript: '"Le jardin est magnifique en automne."',
+  subtitle: "Good listening.",
+  transcript: '"The garden is beautiful in autumn."',
   translation: "The garden is beautiful in autumn.",
-  phonetic: "/ma.ɲi.fik/",
-  note:
-    "The word magnifique is an adjective that doesn't change gender in its singular form.",
+  phonetic: "/ˈbjuː.tə.fəl/",
+  note: 'Tip: "beautiful" is a common adjective.',
 };
 
 export const writingPrompt = {
@@ -968,16 +965,16 @@ export const speakingIntro = {
 
 export const speakingRecording = {
   eyebrow: "PRONUNCIATION PRACTICE",
-  phrase: "Le jardin botanique",
-  phonetic: "/lə ʒaʁ.dɛ̃ bɔ.ta.nik/",
+  phrase: "I study English",
+  phonetic: "/aɪ ˈstʌd.i ˈɪŋ.ɡlɪʃ/",
   timer: "00:04",
   status: "Listening to your voice...",
 };
 
 export const shadowingMode = {
   title: "Shadowing Mode",
-  phrase: "Le silence de la\nforêt.",
-  translation: "The silence of the forest.",
+  phrase: "I study English\nevery morning.",
+  translation: "I study English every morning.",
 };
 
 export const pronunciationScore = {
@@ -990,7 +987,7 @@ export const pronunciationScore = {
 };
 
 export const speakingFeedbackDetail = {
-  title: "Magnifique!",
+  title: "Great job!",
   subtitle: "Your rhythm is near perfect.",
   fluency: 82,
   phonemes: ["Bon", "jour", "née"] as const,
@@ -1013,7 +1010,7 @@ export const speakingSummary = {
 
 export const profile = {
   name: "Julian Thorne",
-  specialty: "Advanced Botany & Latin",
+  specialty: "Daily conversation",
   xp: "12.4k",
   streak: 42,
 };

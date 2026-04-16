@@ -21,8 +21,8 @@ export default function ShadowingModeScreen() {
       }
     >
       <Text className="mt-12 text-[36px] font-extrabold leading-[46px] tracking-[-1px] text-ink">
-        Le silence de la{"\n"}
-        <Text className="text-[#0E8D4B]">forêt.</Text>
+        I study English{"\n"}
+        <Text className="text-[#0E8D4B]">every morning.</Text>
       </Text>
       <Text className="mt-5 text-[18px] italic text-muted">{shadowingMode.translation}</Text>
 

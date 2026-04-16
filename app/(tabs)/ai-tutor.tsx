@@ -73,7 +73,7 @@ export default function AiTutorScreen() {
         <View className="flex-row items-center gap-2">
           <MaterialCommunityIcons name="lightbulb-on-outline" size={14} color="#60716A" />
           <Text className="text-[11px] font-semibold text-muted">
-            Try saying: &quot;Bonjour, comment ça va?&quot;
+            Try saying: &quot;Hello, how are you?&quot;
           </Text>
         </View>
       </View>
